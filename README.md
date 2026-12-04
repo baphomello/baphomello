@@ -17,12 +17,7 @@ reproducible Windows environments.
 
 ## Open-source contributions
 
-I contribute fixes to [OpenKore](https://github.com/OpenKore/openkore). Recent
-merged work includes:
-
-- [Keeping chat rooms in sync after ownership changes](https://github.com/OpenKore/openkore/pull/4624).
-- [Honoring zero-distance gathering settings](https://github.com/OpenKore/openkore/pull/4620).
-- [Acknowledging queued automatic purchases](https://github.com/OpenKore/openkore/pull/4618).
+I contribute to [OpenKore](https://github.com/OpenKore/openkore). 
 
 [Browse my merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Abaphomello+is%3Amerged).
 
